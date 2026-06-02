@@ -1,0 +1,26 @@
+# Local SDK and NuGet caches
+appdata/
+dotnet-home/
+nuget-packages/
+
+# Build and packaging output
+dist/
+src/**/bin/
+src/**/obj/
+
+# Local certificates and vendor binaries
+certs/*
+!certs/.keep
+vendor/
+
+# Optional redistributables are not committed by default
+redist/*.msi
+redist/*.exe
+
+# IDE and OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
